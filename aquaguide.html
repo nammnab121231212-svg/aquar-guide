@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="AquaGuide Web — ไกด์นำเที่ยวพิพิธภัณฑ์สัตว์น้ำเสมือนจริงของคุณ สำรวจสิ่งมีชีวิตทางทะเลกว่า 30 สายพันธุ์ ค้นพบข้อเท็จจริงที่น่าสนใจ และแชทกับนักชีววิทยาทางทะเล AI" />
+  <title>AquaGuide 🐠 พิพิธภัณฑ์สัตว์น้ำเสมือนจริง</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐠</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="aquaguide.css" />
+</head>
+<body>
+
+  <!-- Underwater Animated Background -->
+  <div id="underwater-bg">
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+    <div class="bubble"></div>
+  </div>
+
+  <!-- App Container -->
+  <main id="app-container">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="logo">
+        <div class="logo-icon">🐠</div>
+        <div class="logo-text">
+          <h1>AquaGuide</h1>
+          <span class="tagline">ไกด์นำเที่ยวพิพิธภัณฑ์สัตว์น้ำเสมือนจริง</span>
+        </div>
+      </div>
+      <div class="header-stats">
+        <button type="button" id="voice-toggle" class="header-btn" title="เปิด/ปิด เสียงไกด์นำเที่ยว" aria-label="เปิด/ปิด เสียงไกด์นำเที่ยว">
+          <span class="btn-icon">🔊</span>
+          <span class="btn-text">เสียงไกด์: ปิด</span>
+        </button>
+        <div class="stat">
+          <span class="stat-value" id="species-count">30</span>
+          <span class="stat-label">สายพันธุ์</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="questions-count">0</span>
+          <span class="stat-label">คำถาม</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Species Quick Explore -->
+    <section class="species-section">
+      <div class="section-title">🌊 สำรวจอย่างรวดเร็ว</div>
+      <div class="species-grid" id="species-grid">
+        <button type="button" class="species-card" data-species="clownfish">
+          <span class="card-emoji">🐠</span>
+          <span class="card-name">ปลาการ์ตูน</span>
+          <span class="card-latin">A. ocellaris</span>
+        </button>
+        <button type="button" class="species-card" data-species="great white shark">
+          <span class="card-emoji">🦈</span>
+          <span class="card-name">ฉลามขาว</span>
+          <span class="card-latin">C. carcharias</span>
+        </button>
+        <button type="button" class="species-card" data-species="blue tang">
+          <span class="card-emoji">🐟</span>
+          <span class="card-name">ปลาบลูแทงค์</span>
+          <span class="card-latin">P. hepatus</span>
+        </button>
+        <button type="button" class="species-card" data-species="green sea turtle">
+          <span class="card-emoji">🐢</span>
+          <span class="card-name">เต่าตนุ</span>
+          <span class="card-latin">C. mydas</span>
+        </button>
+        <button type="button" class="species-card" data-species="giant pacific octopus">
+          <span class="card-emoji">🐙</span>
+          <span class="card-name">หมึกยักษ์ปาซิฟิก</span>
+          <span class="card-latin">E. dofleini</span>
+        </button>
+        <button type="button" class="species-card danger-card" data-species="box jellyfish">
+          <span class="card-emoji">🪸</span>
+          <span class="card-name">แมงกะพรุนกล่อง</span>
+          <span class="card-latin">C. fleckeri</span>
+        </button>
+        <button type="button" class="species-card" data-species="bottlenose dolphin">
+          <span class="card-emoji">🐬</span>
+          <span class="card-name">โลมาปากขวด</span>
+          <span class="card-latin">T. truncatus</span>
+        </button>
+        <button type="button" class="species-card" data-species="humpback whale">
+          <span class="card-emoji">🐋</span>
+          <span class="card-name">วาฬหลังค่อม</span>
+          <span class="card-latin">M. novaeangliae</span>
+        </button>
+        <button type="button" class="species-card" data-species="pufferfish">
+          <span class="card-emoji">🐡</span>
+          <span class="card-name">ปลาปักเป้า</span>
+          <span class="card-latin">Tetraodontidae</span>
+        </button>
+        <button type="button" class="species-card" data-species="seahorse">
+          <span class="card-emoji">🌊</span>
+          <span class="card-name">ม้าน้ำ</span>
+          <span class="card-latin">H. kuda</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Chat Container -->
+    <div class="chat-container">
+
+      <!-- Messages Area -->
+      <div class="chat-messages" id="chat-messages">
+
+        <!-- Welcome Message -->
+        <div class="message bot">
+          <div class="message-avatar">🐠</div>
+          <div class="message-bubble">
+            <div class="welcome-content">
+              <div class="welcome-emoji">🌊</div>
+              <div class="welcome-title">ยินดีต้อนรับสู่ AquaGuide!</div>
+              <div class="welcome-subtitle">ฉันคือนักชีววิทยาทางทะเลเสมือนจริงของคุณ ถามฉันเกี่ยวกับปลา ฉลาม วาฬ หรือสิ่งมีชีวิตในมหาสมุทรได้เลย หรือคลิกการ์ดด้านบนเพื่อสำรวจได้ทันที!</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator hidden" id="typing-indicator">
+          <div class="message-avatar">🐠</div>
+          <div class="typing-dots">
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+            <div class="typing-dot"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Input Area -->
+      <div class="chat-input-area">
+        <div class="suggestions" id="suggestions">
+          <!-- JS will populate suggestion chips -->
+        </div>
+        <div class="input-row">
+          <input type="text" id="chat-input" placeholder="ถามคำถามเกี่ยวกับสิ่งมีชีวิตในทะเล..." autocomplete="off" spellcheck="false" />
+          <button type="button" id="mic-btn" class="input-btn" title="พูดคำถามของคุณ" aria-label="พูดคำถามของคุณ">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+              <line x1="12" y1="19" x2="12" y2="23"></line>
+              <line x1="8" y1="23" x2="16" y2="23"></line>
+            </svg>
+          </button>
+          <button type="button" id="send-btn" disabled aria-label="ส่งข้อความ" title="ส่งข้อความ">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="22" y1="2" x2="11" y2="13"></line>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <script src="aquaguide.js"></script>
+</body>
+</html>
